@@ -1,0 +1,329 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.navbar{
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 25px;
+  background-color: rgb(189, 137, 110);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+}
+.navbar .logo{
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 700;
+  font-family:cursive;
+  color: white;
+  text-transform: uppercase;
+}
+.navbar ul {
+  display: flex;
+}
+
+.navbar ul li {
+  list-style: none;
+  margin: 10px;
+  padding: 10px;
+}
+.navbar ul li a {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: sans-serif;
+  padding: 25px;
+  transition: .5s;
+  color: white;
+}
+.logo:hover{
+    color: rgb(255, 173, 20);
+    transition: .5s;
+}
+.navbar ul li a:hover{
+    color: rgb(255, 173, 20);
+    text-decoration: underline;
+}
+.menu-toggle{
+  display: none;
+}
+section{
+ padding: 150px 200px 100px;
+}
+.hero-section{
+      height: 100vh;
+    background: linear-gradient(rgba(200, 170, 120, 0.3), rgba(200, 170, 120, 0.3)),
+      url(47e0f714dc12cbab50ab0bc3169bada3.jpg) center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+}    
+.hero-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: cursive;
+    margin-bottom: 15px;
+  }
+.btn-shop {
+    display: inline-block;
+    background-color: #8B4513;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1em;
+    border: 2px solid rgb(134, 32, 32);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+.btn-shop:hover {
+    background-color: #A0522D;
+    transform: scale(1.1,1.2);
+}
+.about-us{
+   text-align: center;
+    padding: 60px 80px;
+}
+.about-us h1{
+  text-align: center;
+    font-family: cursive;
+    margin-bottom: 30px;
+    color:rgb(159, 104, 64);
+}
+.about-content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.about-content-wrapper img {
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    height: auto;
+    order: 2;
+}
+.about-content-wrapper p{
+    color: #ad4568;
+    font-size: 1.5em;
+    padding: 10px;
+    margin: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.6;
+    max-width: 500px;
+    text-align: left;
+    order: 1;
+  }
+.products{
+  color: rgb(129, 53, 78);
+  background-color:rgb(223, 170, 187);
+  padding: 80px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.products h1{
+text-align: center;
+  margin: 30px;
+  margin-bottom: 20px;
+  font-family: cursive;
+  font-size: 30px;
+}
+.products img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.main{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+.products-section{
+    color: rgb(192, 133, 153);
+  background-color: rgb(219, 153, 175);
+    padding: 50px 20px;
+    text-align: center;
+}
+h2{
+    color: #81354e;
+    font-family: cursive;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+.product-list {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+.product-card {
+    width: 250px; 
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.product-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.product-card h3{
+    color: #ad4568;
+    font-size: 1.2em;
+    font-weight: bold;
+    font-family: cursive;
+}
+.product-card:hover{
+transform: scale(1.1);
+transition: .7s ease;
+}
+  .footer {
+    background-color: #cdc2b6;
+    text-align: center;
+    padding: 30px 0;
+  }
+
+  .footer h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-family: cursive;
+  }
+
+  .footer h3 {
+    margin: 10px;
+    color: #222;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+  .footer i {
+    margin-right: 8px;
+    color: #000;
+  }
+@media (min-width: 300px) and (max-width: 480px) {
+    section {
+        padding: 80px 20px 50px;
+    }
+    .navbar {
+        padding: 15px 20px;
+    }
+    .navbar .logo {
+        font-size: 24px; 
+    }
+    .navbar ul {
+        display: none; 
+    }
+    .menu-toggle {
+        display: block; 
+        font-size: 30px;
+        cursor: pointer;
+        color: white;
+    }
+    .hero-section h1 {
+        font-size: 30px; 
+    }
+    .about-us {
+        padding: 40px 20px;
+    }
+    .about-content-wrapper {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .about-content-wrapper img {
+        width: 100%;
+        max-width: 200px;
+        order: 1;
+    }
+    .about-content-wrapper p {
+        font-size: 1.1em; 
+        text-align: center; 
+        max-width: 100%;
+        order: 2;
+    }
+    
+    .products-section {
+        padding: 50px 10px;
+    }
+    .product-list {
+        gap: 15px;
+    }
+    .product-card {
+        width: 100%; 
+        max-width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .product-card h3 {
+        font-size: 1.1em;
+    }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+    section {
+        padding: 100px 40px 70px;
+    }
+    .navbar {
+        padding: 20px 40px;
+    }
+    .navbar ul li a {
+        font-size: 18px;
+        padding: 15px;
+    }
+    .about-us {
+        padding: 50px 40px;
+    }
+    .about-content-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .about-content-wrapper img {
+        width: 100%;
+        max-width: 250px;
+        order: 1;
+    }
+    .about-content-wrapper p {
+        font-size: 1.3em; 
+        text-align: center;
+        max-width: 85%;
+        order: 2;
+    }
+    .products-section {
+        padding: 60px 20px;
+    }
+    .product-card {
+        width: calc(50% - 20px);
+        max-width: 350px;
+    }
+         .footer {
+        padding: 20px 0;
+    }
+}
